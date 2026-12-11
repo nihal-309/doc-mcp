@@ -42,5 +42,5 @@ dist/
 *.tmp
 *.bak
 
-results/
+evals/results/
 tests/
