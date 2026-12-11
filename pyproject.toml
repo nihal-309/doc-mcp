@@ -1,0 +1,17 @@
+[project]
+name = "claude-playground"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-genai>=3.9.0",
+    "mcp[cli]>=2.3.0",
+    "ollama>=0.6.5",
+    "prompt-toolkit>=3.0.53",
+    "psycopg>=3.3.10",
+    "psycopg-binary>=3.3.10",
+    "psycopg2-binary>=2.9.13",
+    "python-dotenv>=1.2.4",
+    "sqlalchemy>=2.1.10",
+]
