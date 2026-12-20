@@ -1,4 +1,4 @@
-# Claude Playground: a document MCP server with an eval suite
+# doc-mcp: PostgreSQL document tools and an LLM evaluation suite
 
 A small project for learning the Model Context Protocol (MCP) end to end: an MCP server that exposes a document store, a client and CLI chat app that connect any LLM to it, and an eval suite that measures how well a model actually uses the server.
 
